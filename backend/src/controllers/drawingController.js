@@ -5,7 +5,7 @@
 
 const Drawing = require('../models/Drawing');
 
-// ─── POST /api/drawings ───────────────────────────────────────────────────────
+
 // Save a new drawing (base64 PNG from canvas)
 const saveDrawing = async (req, res) => {
   try {
@@ -44,8 +44,7 @@ const saveDrawing = async (req, res) => {
   }
 };
 
-// ─── GET /api/drawings/my ─────────────────────────────────────────────────────
-// Get all drawings for the logged-in user
+
 const getMyDrawings = async (req, res) => {
   try {
     const page = parseInt(req.query.page) || 1;

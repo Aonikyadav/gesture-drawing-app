@@ -5,6 +5,8 @@
  * Usage: router.get('/protected', authMiddleware, controller)
  */
 
+
+
 const jwt = require('jsonwebtoken');
 
 const authMiddleware = (req, res, next) => {

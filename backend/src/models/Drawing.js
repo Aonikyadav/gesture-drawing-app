@@ -46,6 +46,7 @@ const drawingSchema = new mongoose.Schema(
   }
 );
 
+
 // Index for fast queries by user
 drawingSchema.index({ userId: 1, createdAt: -1 });
 

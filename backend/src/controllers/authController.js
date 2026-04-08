@@ -3,6 +3,7 @@
  * Handles user registration and login with bcrypt + JWT
  */
 
+
 const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
 const User = require('../models/User');
